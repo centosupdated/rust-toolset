@@ -1,0 +1,70 @@
+Summary:        Package that installs rust-toolset
+Name:           rust-toolset
+Version:        1.31.0
+Release:        1%{?dist}
+License:        ASL 2.0 or MIT
+
+Source0:        macros.%{name}
+
+Requires:       rust = 1.31.0
+Requires:       cargo = 1.31.0
+
+%description
+This is the main package for rust-toolset.
+
+%install
+
+# This allows users to build packages using Rust Toolset.
+%{__install} -D -m 644 %{S:0} %{buildroot}%{rpmmacrodir}/macros.%{name}
+
+%files
+%{rpmmacrodir}/macros.%{name}
+
+%changelog
+* Thu Dec 13 2018 Josh Stone <jistone@redhat.com> - 1.31.0-1
+- Update to Rust and Cargo 1.31.0.
+
+* Wed Dec 12 2018 Josh Stone <jistone@redhat.com> - 1.30.1-1
+- Update to Rust 1.30.1 and Cargo 1.30.0.
+
+* Tue Nov 06 2018 Josh Stone <jistone@redhat.com> - 1.29.2-1
+- Update to Rust 1.29.2 and Cargo 1.29.0.
+
+* Thu Nov 01 2018 Josh Stone <jistone@redhat.com> - 1.28.0-1
+- Update to Rust and Cargo 1.28.0.
+
+* Thu Nov 01 2018 Josh Stone <jistone@redhat.com> - 1.27.2-1
+- Update to Rust 1.27.2 and Cargo 1.27.0.
+
+* Thu Oct 04 2018 Josh Stone <jistone@redhat.com> - 1.26.2-4
+- Drop SCL macros. (rhbz1635067)
+
+* Fri Aug 03 2018 Vít Ondruch <vondruch@redhat.com> - 1.26.2-3
+- scl_files hack is not needed anymore.
+
+* Tue Jul 31 2018 Josh Stone <jistone@redhat.com> - 1.26.2-2
+- Rename to rust-toolset-1.26 for modules.
+
+* Mon Jun 04 2018 Josh Stone <jistone@redhat.com> - 1.26.2-1
+- Update to Rust 1.26.2
+
+* Thu May 31 2018 Josh Stone <jistone@redhat.com> - 1.26.1-1
+- Update to Rust 1.26.1
+
+* Tue May 22 2018 Josh Stone <jistone@redhat.com> - 1.26.0-1
+- Update to Rust and Cargo 1.26.0
+
+* Tue May 08 2018 Josh Stone <jistone@redhat.com> - 1.25.0-2
+- Add more macros to the runtime subpackage
+
+* Tue Apr 03 2018 Josh Stone <jistone@redhat.com> - 1.25.0-1
+- Update to rust-1.25.0 and cargo-0.26.0
+
+* Thu Feb 22 2018 Josh Stone <jistone@redhat.com> - 1.24.0-1
+- Update to rust-1.24.0 and cargo-0.25.0
+
+* Tue Feb 20 2018 Josh Stone <jistone@redhat.com> - 1.23.0-2
+- Add the %%enable_rusttoolset7 macro to the runtime subpackage.
+
+* Tue Jan 16 2018 Josh Stone <jistone@redhat.com> - 1.23.0-1
+- Initial rust-toolset on el8
