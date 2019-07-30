@@ -1,13 +1,13 @@
 Summary:        Package that installs rust-toolset
 Name:           rust-toolset
-Version:        1.31.0
+Version:        1.35.0
 Release:        1%{?dist}
 License:        ASL 2.0 or MIT
 
 Source0:        macros.%{name}
 
-Requires:       rust = 1.31.0
-Requires:       cargo = 1.31.0
+Requires:       rust = %{version}
+Requires:       cargo = %{version}
 
 %description
 This is the main package for rust-toolset.
@@ -21,6 +21,24 @@ This is the main package for rust-toolset.
 %{rpmmacrodir}/macros.%{name}
 
 %changelog
+* Fri May 24 2019 Josh Stone <jistone@redhat.com> - 1.35.0-1
+- Update to Rust and Cargo 1.35.0.
+
+* Tue May 14 2019 Josh Stone <jistone@redhat.com> - 1.34.2-1
+- Update to 1.34.2 -- fixes CVE-2019-12083.
+
+* Thu May 09 2019 Josh Stone <jistone@redhat.com> - 1.34.1-1
+- Update to Rust and Cargo 1.34.1.
+
+* Thu Apr 11 2019 Josh Stone <jistone@redhat.com> - 1.34.0-1
+- Update to Rust and Cargo 1.34.0.
+
+* Wed Apr 10 2019 Josh Stone <jistone@redhat.com> - 1.33.0-1
+- Update to Rust and Cargo 1.33.0.
+
+* Tue Apr 09 2019 Josh Stone <jistone@redhat.com> - 1.32.0-1
+- Update to Rust and Cargo 1.32.0.
+
 * Thu Dec 13 2018 Josh Stone <jistone@redhat.com> - 1.31.0-1
 - Update to Rust and Cargo 1.31.0.
 
