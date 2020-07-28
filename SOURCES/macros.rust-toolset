@@ -48,7 +48,4 @@ EOF\
 
 %cargo_test %__cargo test --release %{?_smp_mflags} --no-fail-fast
 
-%cargo_install (\
-%__cargo install --path . \
-%{__rm} %{buildroot}%{_prefix}/.crates.toml \
-)
+%cargo_install %__cargo install --no-track --path .
