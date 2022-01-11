@@ -1,7 +1,7 @@
 Summary:        Package that installs rust-toolset
 Name:           rust-toolset
-Version:        1.54.0
-Release:        2%{?dist}
+Version:        1.56.1
+Release:        1%{?dist}
 License:        ASL 2.0 or MIT
 
 Source0:        macros.%{name}
@@ -21,6 +21,12 @@ This is the main package for rust-toolset.
 %{rpmmacrodir}/macros.%{name}
 
 %changelog
+* Thu Nov 04 2021 Josh Stone <jistone@redhat.com> - 1.56.1-1
+- Update to Rust and Cargo 1.56.1.
+
+* Fri Oct 29 2021 Josh Stone <jistone@redhat.com> - 1.55.0-1
+- Update to Rust and Cargo 1.55.0.
+
 * Tue Aug 10 2021 Mohan Boddu <mboddu@redhat.com> - 1.54.0-2
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
